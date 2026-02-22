@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Database Structure Visualizer
 
-## Getting Started
+### A lightweight project to visualize the dynamic structure of your database.
 
-First, run the development server:
+It uses your database schema to map table relationships and connections, helping you clearly understand how your data is organized. The tool also tracks enrichment history applied to tables via scripts, AI processes, or backfills — making it easier to audit data transformations over time.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- 📊 Visualizes table schemas and relationships
+- 🔗 Detects connections beyond direct foreign keys
+- 🕓 Tracks enrichment and backfill history
+- 🧠 Helps understand unfamiliar schemas
+- 🚀 Useful for planning safe migrations
+- 🔀 Supports polymorphic links between tables (e.g., entity + entity_id patterns used by tables like users and products)
+- 📝 Fully editable JSON format to define and replicate custom schemas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This is especially helpful for tracking relationships that aren’t explicitly defined via foreign key constraints.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Live Demo
+> https://dbiewer.vercel.app/
 
-## Learn More
+<img width="3024" height="1712" alt="image" src="https://github.com/user-attachments/assets/df0a89c8-39e1-47c4-8b8c-220e85e6fa6c" />
+<img width="3024" height="1714" alt="image" src="https://github.com/user-attachments/assets/372cef7f-3a7e-4c01-bea9-f3f43f6de035" />
+<img width="3024" height="1714" alt="image" src="https://github.com/user-attachments/assets/cd0b3312-fcb4-4641-adee-bd24e7570657" />
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
